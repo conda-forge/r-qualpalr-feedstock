@@ -36,12 +36,12 @@ requirements:
     - {{ posix }}zip               # [win]
     - cross-r-base {{ r_base }}    # [build_platform != target_platform]
   host:
-    - r-base >=4.0.0
+    - r-base
     - r-cpp11
     - llvm-openmp                  # [osx]
     - libgomp                      # [not osx]
   run:
-    - r-base >=4.0.0
+    - r-base
 
 test:
   commands:
